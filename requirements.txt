@@ -1,0 +1,5 @@
+yt-dlp>=2026.8.19
+customtkinter>=6.0.0
+pillow>=12.0
+# jen pro sestavení .exe
+pyinstaller>=6.0

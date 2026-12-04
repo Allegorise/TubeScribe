@@ -1,0 +1,18 @@
+# sestavení (PyInstaller)
+dist/
+build/
+*.spec
+__pycache__/
+
+# uživatelská data
+*_config.json
+*_nastaveni.json
+Transcipts/
+Transcripts/
+transcripty/
+
+# vygenerovaný náhled ikony
+ikona_nahled.png
+
+# starý CLI skript (nahrazen aplikací)
+stahni_transcripty.py
