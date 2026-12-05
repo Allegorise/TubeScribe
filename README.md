@@ -2,6 +2,24 @@
 
 A small portable Windows app that downloads transcripts (subtitles) of every video in a YouTube playlist into a folder on your computer. Each transcript is saved as a `.txt` file named after the video.
 
+![TubeScribe window](docs/screenshot.png)
+
+## Download and run
+
+1. Go to [Releases](../../releases/latest) and download `TubeScribe.exe`.
+2. Put it in any folder and double-click it. No installation, no admin rights and no Python needed.
+
+### "Windows protected your PC" on first launch
+
+The first time you run it, Windows may show a blue **Windows protected your PC** (SmartScreen) warning. This is normal for small free apps: the `.exe` is not digitally signed, because a code-signing certificate costs a few hundred euros a year. It does not mean the app is harmful.
+
+To run it anyway:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+Windows remembers this choice, so the warning appears only once. If you prefer not to run an unsigned `.exe`, you can run TubeScribe from the source code instead (see below).
+
 ## Features
 
 - Works on a whole playlist or on a single video.
@@ -14,7 +32,7 @@ A small portable Windows app that downloads transcripts (subtitles) of every vid
 
 > YouTube blocks downloads of its machine-translated subtitles (HTTP 429), so TubeScribe offers only languages that can actually be downloaded.
 
-## Run from source
+## Run from source (Python)
 
 ```bash
 pip install -r requirements.txt
