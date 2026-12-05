@@ -55,4 +55,8 @@ The result is `dist/TubeScribe.exe`.
 | `preklady.py` | Interface texts in all languages |
 | `vytvor_ikonu.py` | Draws the icon (`ikona.ico`, `ikona.png`) |
 
+## License
+
+[MIT](LICENSE) © 2026 Pavla Novotná (Allegorise)
+
 Not affiliated with YouTube or Google.
